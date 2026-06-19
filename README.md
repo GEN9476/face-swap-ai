@@ -1,7 +1,7 @@
 # 🎭 AI Face Swap
 
 > A simple, clean, and powerful AI Face Swap App.
-> **Developed by:** [@aaka8h](https://t.me/GEN9476)
+> **Developed by:** [@GEN9476](https://t.me/GEN9476)
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)
 ![Flask](https://img.shields.io/badge/Flask-3.0-green.svg)
@@ -58,7 +58,6 @@ This app is pre-configured for **Vercel**.
 
 For full source code, customization, or API integration support, contact the developer:
 
-* **Telegram:** [@aaka8h](https://t.me/GEN9476)
 
 ---
 
